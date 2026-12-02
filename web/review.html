@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="application-name" content="singles-workbench-v0.1"><meta name="viewport" content="width=device-width,initial-scale=1"><title>羽球复盘 · 单打分析</title><link rel="stylesheet" href="/auto.css"><script defer src="/auto.js"></script></head>
+<body><header class="top"><strong>羽球复盘</strong><nav><button id="sample">合成战报示例</button></nav></header>
+<main><section class="hero"><div><h1>场外单打复盘</h1><p>导入底线后方固定机位的单打录像。系统自动标定球场、识别可用片段并生成复盘。</p><label>分析内容 <select id="profile"><option value="full">完整复盘 · 打法与训练</option><option value="positions">站位速览 · 不分析球轨</option></select></label> <label class="upload" for="file">导入录像<input id="file" type="file" accept="video/*"></label></div><div class="court" aria-hidden="true"><i></i><b></b></div></section>
+<div class="status"><strong id="name"></strong><p id="model-state" hidden></p><p id="state" role="status">选择分析内容，再导入录像。</p><progress hidden id="progress" max="1"></progress></div>
+<section><h2>双方打法与训练</h2><div id="advice"></div></section>
+<div class="grid"><section><h2>录像回看</h2><div class="screen"><video id="video" controls playsinline></video><canvas id="overlay"></canvas></div>
+<div id="timeline"></div></section>
+<section><h2>复盘摘要</h2><div id="overview"></div></section></div>
+<section><h2>回合逐拍</h2><div id="rally-shots"></div></section><section><div class="bar"><h2>图表与识别依据</h2><div><button id="html" disabled>导出图文战报</button> <button id="csv" disabled>导出 CSV</button> <button id="json" disabled>导出 JSON</button></div></div><div id="segment"></div><div id="quality"></div></section></main></body></html>

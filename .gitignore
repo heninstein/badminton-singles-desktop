@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.job-*/
+*.onnx
+*.part
+*.mp4
+*.mov
+*.avi
+!sample/synthetic.mp4
+*.zip
+.env*
+_验收/
+_版本备份/
+
